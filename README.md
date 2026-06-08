@@ -4,6 +4,8 @@ Build an end-to-end AI document intelligence application that converts claim
 PDFs into RAG answers, structured records, ML-ready CSV data, dynamic agent
 responses, FastAPI endpoints, and a ready-made React UI.
 
+## Note:- This is the free course with one module only. In order to learn the complete path. Refer below.
+
 ## 📚 Want to Learn More?
 
 👉 **Enroll Here:**  
